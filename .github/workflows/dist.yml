@@ -33,10 +33,9 @@ jobs:
         os:
           - ubuntu-latest
           - ubuntu-26.04-arm
+          - ubuntu-24.04-riscv
           - windows-latest
           #- windows-11-arm https://github.com/sagemath/memory_allocator/issues/14
-          - macos-15-intel
-          - macos-latest
     steps:
       - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v10.3.3
